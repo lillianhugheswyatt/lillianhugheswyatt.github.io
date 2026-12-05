@@ -9,7 +9,7 @@ I am currently an AWS Quantum Postdoctoral Scholar at Caltech, where I am invest
 Outside of the lab, you can find me playing music (either bass guitar with my band, [Dead Flowers](https://www.youtube.com/watch?v=apCyiD3FHiI), or violin with the Caltech Orchestra), training for my next marathon, and traveling the world when time or conferences permit!
 
 
-## Employment
+## Experience
 - **California Institute of Technology**, Pasadena, CA, U.S.A. (Nov. 2025–Present)
     - AWS Quantum Postdoctoral Scholar
 
