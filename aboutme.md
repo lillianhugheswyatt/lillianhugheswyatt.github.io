@@ -11,7 +11,7 @@ Outside of the lab, you can find me playing music (either bass guitar with my ba
 
 ## Experience
 - **California Institute of Technology**, Pasadena, CA, U.S.A. (Nov. 2025–Present)
-    - AWS Quantum Postdoctoral Scholar
+    - AWS Quantum Postdoctoral Scholar, Institute for Quantum Information and Matter
 
 ## Education
 - **University of California Santa Barbara**, Santa Barbara, CA, U.S.A. (2019–2025)
